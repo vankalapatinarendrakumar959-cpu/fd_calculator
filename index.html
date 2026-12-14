@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FD Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="calculator">
+        <h1>FD CALCULATOR</h1>
+
+        <div class="input-section">
+            <label for="investment">Invested Value</label>
+            <input type="range" id="investment" min="1000" max="1000000" step="1000" value="100000">
+            <span id="investment-value">₹1,00,000</span>
+        </div>
+
+        <div class="input-section">
+            <label for="interest-rate">Rate of Interest (%)</label>
+            <input type="range" id="interest-rate" min="1" max="18" step="0.1" value="6.5">
+            <span id="interest-rate-value">6.5%</span>
+        </div>
+
+        <div class="input-section">
+            <label for="time-period">Time Period (In years)</label>
+            <input type="range" id="time-period" min="1" max="65" step="1" value="6">
+            <span id="time-period-value">6</span>
+        </div>
+
+        <button id="calculate-button" type="button">Calculate</button>
+
+        <div class="output-section">
+            <p>INVESTED AMOUNT: <span id="invested-amount">₹1,00,000</span></p>
+            <p>ESTIMATED RETURN: <span id="estimated-return">₹0</span></p>
+            <p>TOTAL AMOUNT: <span id="total-amount">₹1,00,000</span></p>
+        </div>
+
+        <p class="note">Note: Interest is calculated quarterly. Actual bank FD returns may differ.</p>
+    </div>
+</body>
+</html>
